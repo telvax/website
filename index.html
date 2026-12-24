@@ -180,6 +180,7 @@ fn sentiment(input: Input) -> Result[Output, Status]:
       <li><strong>telvax serve</strong><span>HTTP server for <code>@endpoint</code></span></li>
       <li><strong>telvax build</strong><span>Native code with MLIR and LLVM</span></li>
       <li><strong>tvpm</strong><span>Package manager with a lockfile</span></li>
+      <li><strong>telvaxup</strong><span>Version manager for installed compilers</span></li>
       <li><strong>Language server</strong><span>Hover, completion, go to definition</span></li>
       <li><strong>VS Code extension</strong><span>Highlighting and inferred-type hints</span></li>
       <li><strong>Debugger</strong><span>Over the Debug Adapter Protocol</span></li>
@@ -221,7 +222,7 @@ export PATH="$HOME/.telvax/bin:$PATH"</pre>
           <figcaption>Run it</figcaption>
 <pre>telvax run hello.tvx main</pre>
         </figure>
-        <p class="caption">Telvax is a command-line tool. The script installs <code>telvax</code> and <code>tvpm</code> in <code>~/.telvax/bin</code>.</p>
+        <p class="caption">Telvax is a command-line tool. The script installs <code>telvax</code>, <code>tvpm</code> and <code>telvaxup</code> in <code>~/.telvax/bin</code>, and can delegate to Homebrew, WinGet, Scoop or the APT/DNF/Arch repositories. Run <code>telvax doctor</code> to check your environment or <code>telvaxup use 1.0.5</code> to switch compiler versions.</p>
       </div>
     </div>
     <aside class="alpha">
