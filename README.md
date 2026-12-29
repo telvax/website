@@ -1,8 +1,11 @@
-# Telvax website
+# Telvax website (retired)
 
-The landing page of Telvax: what the language is, what it is for and how to install it. It links to the
-documentation, which is `site/` in [telvax/telvax](https://github.com/telvax/telvax) and is published at
-<https://telvax.github.io/telvax/>. The playground (WebAssembly) is `playground/` there too.
+This landing page was unified into [telvax/telvax-site](https://github.com/telvax/telvax-site), published at
+<https://telvax.github.io/>. `index.html` and `404.html` here now redirect to the unified site, and
+`.github/workflows/pages.yml` should not be run (it would restore the old landing page).
+Documentation is at <https://telvax.github.io/docs/>.
+
+The notes below are kept for reference.
 
 ## The page
 
